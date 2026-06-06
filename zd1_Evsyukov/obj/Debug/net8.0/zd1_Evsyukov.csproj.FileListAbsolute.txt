@@ -1,0 +1,14 @@
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\obj\Debug\net8.0\zd1_Evsyukov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\obj\Debug\net8.0\zd1_Evsyukov.AssemblyInfoInputs.cache
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\obj\Debug\net8.0\zd1_Evsyukov.AssemblyInfo.cs
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\obj\Debug\net8.0\zd1_Evsyukov.csproj.CoreCompileInputs.cache
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\bin\Debug\net8.0\zd1_Evsyukov.exe
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\bin\Debug\net8.0\zd1_Evsyukov.deps.json
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\bin\Debug\net8.0\zd1_Evsyukov.runtimeconfig.json
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\bin\Debug\net8.0\zd1_Evsyukov.dll
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\bin\Debug\net8.0\zd1_Evsyukov.pdb
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\obj\Debug\net8.0\zd1_Evsyukov.dll
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\obj\Debug\net8.0\refint\zd1_Evsyukov.dll
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\obj\Debug\net8.0\zd1_Evsyukov.pdb
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\obj\Debug\net8.0\zd1_Evsyukov.genruntimeconfig.cache
+C:\Users\st312-01\Desktop\zd1_Evsyukov\zd1_Evsyukov\zd1_Evsyukov\obj\Debug\net8.0\ref\zd1_Evsyukov.dll
